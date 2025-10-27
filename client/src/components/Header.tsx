@@ -1,4 +1,4 @@
-import { Search, Moon, Sun } from "lucide-react";
+import { Search, Moon, Sun, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useState, useEffect } from "react";
@@ -25,14 +25,19 @@ export default function Header({ onSearchChange, searchValue }: HeaderProps) {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60 shadow-sm">
       <div className="container mx-auto flex h-16 md:h-20 items-center justify-between px-4 md:px-8">
         <div className="flex items-center gap-2">
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 md:w-10 md:h-10 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg md:text-xl">F</span>
+            <div className="w-10 h-10 md:w-12 md:h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg">
+              <Sparkles className="w-6 h-6 md:w-7 md:h-7 text-primary-foreground" />
             </div>
-            <h1 className="text-xl md:text-2xl font-bold">FundaClass</h1>
+            <div>
+              <h1 className="text-xl md:text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                FundaClass
+              </h1>
+              <p className="text-xs text-muted-foreground hidden md:block">Project Hub</p>
+            </div>
           </div>
         </div>
 
@@ -42,7 +47,7 @@ export default function Header({ onSearchChange, searchValue }: HeaderProps) {
             <Input
               type="search"
               placeholder="Search projects..."
-              className="pl-9"
+              className="pl-9 border-2"
               value={searchValue}
               onChange={(e) => onSearchChange(e.target.value)}
               data-testid="input-search-desktop"
@@ -54,6 +59,7 @@ export default function Header({ onSearchChange, searchValue }: HeaderProps) {
             onClick={toggleTheme}
             data-testid="button-theme-toggle"
             aria-label="Toggle theme"
+            className="rounded-xl"
           >
             {theme === 'light' ? (
               <Moon className="h-5 w-5" />
@@ -70,7 +76,7 @@ export default function Header({ onSearchChange, searchValue }: HeaderProps) {
           <Input
             type="search"
             placeholder="Search projects..."
-            className="pl-9"
+            className="pl-9 border-2"
             value={searchValue}
             onChange={(e) => onSearchChange(e.target.value)}
             data-testid="input-search-mobile"

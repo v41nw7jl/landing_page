@@ -1,5 +1,6 @@
 import ProjectGrid from '../ProjectGrid';
 import type { Project } from '@shared/schema';
+import { Calculator, Microscope, Languages } from 'lucide-react';
 
 export default function ProjectGridExample() {
   const projects: Project[] = [
@@ -8,7 +9,7 @@ export default function ProjectGridExample() {
       name: 'Math Academy',
       description: 'Interactive mathematics learning platform',
       subdomain: 'math.fundaclass.eu.org',
-      icon: '📐',
+      iconComponent: Calculator,
       status: 'live',
     },
     {
@@ -16,7 +17,7 @@ export default function ProjectGridExample() {
       name: 'Science Lab',
       description: 'Virtual science experiments and simulations',
       subdomain: 'science.fundaclass.eu.org',
-      icon: '🔬',
+      iconComponent: Microscope,
       status: 'live',
     },
     {
@@ -24,7 +25,7 @@ export default function ProjectGridExample() {
       name: 'Language Center',
       description: 'Multi-language learning resources',
       subdomain: 'language.fundaclass.eu.org',
-      icon: '🗣️',
+      iconComponent: Languages,
       status: 'beta',
     },
   ];

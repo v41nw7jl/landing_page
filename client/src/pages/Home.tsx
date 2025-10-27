@@ -4,14 +4,30 @@ import Hero from "@/components/Hero";
 import ProjectGrid from "@/components/ProjectGrid";
 import Footer from "@/components/Footer";
 import type { Project } from "@shared/schema";
+import { 
+  Calculator, 
+  Microscope, 
+  Languages, 
+  BookOpen, 
+  Palette, 
+  Music, 
+  Code, 
+  Globe, 
+  TrendingUp, 
+  Brain, 
+  Library,
+  Heart
+} from "lucide-react";
 
+// TODO: Replace with actual project configuration
+// This data should eventually come from a config file or API
 const mockProjects: Project[] = [
   {
     id: '1',
     name: 'Math Academy',
     description: 'Interactive mathematics learning platform with step-by-step problem solving and adaptive quizzes',
     subdomain: 'math.fundaclass.eu.org',
-    icon: '📐',
+    iconComponent: Calculator,
     status: 'live',
     category: 'Mathematics'
   },
@@ -20,7 +36,7 @@ const mockProjects: Project[] = [
     name: 'Science Lab',
     description: 'Virtual science experiments and simulations for physics, chemistry, and biology',
     subdomain: 'science.fundaclass.eu.org',
-    icon: '🔬',
+    iconComponent: Microscope,
     status: 'live',
     category: 'Science'
   },
@@ -29,7 +45,7 @@ const mockProjects: Project[] = [
     name: 'Language Center',
     description: 'Multi-language learning resources with interactive exercises and pronunciation guides',
     subdomain: 'language.fundaclass.eu.org',
-    icon: '🗣️',
+    iconComponent: Languages,
     status: 'beta',
     category: 'Languages'
   },
@@ -38,7 +54,7 @@ const mockProjects: Project[] = [
     name: 'History Hub',
     description: 'Explore world history through interactive timelines and multimedia content',
     subdomain: 'history.fundaclass.eu.org',
-    icon: '📚',
+    iconComponent: BookOpen,
     status: 'live',
     category: 'History'
   },
@@ -47,7 +63,7 @@ const mockProjects: Project[] = [
     name: 'Art Studio',
     description: 'Digital art creation tools and tutorials for beginners and advanced artists',
     subdomain: 'art.fundaclass.eu.org',
-    icon: '🎨',
+    iconComponent: Palette,
     status: 'live',
     category: 'Arts'
   },
@@ -56,7 +72,7 @@ const mockProjects: Project[] = [
     name: 'Music Theory',
     description: 'Learn music theory, composition, and instrument techniques with interactive lessons',
     subdomain: 'music.fundaclass.eu.org',
-    icon: '🎵',
+    iconComponent: Music,
     status: 'beta',
     category: 'Music'
   },
@@ -65,7 +81,7 @@ const mockProjects: Project[] = [
     name: 'Code Academy',
     description: 'Programming tutorials and challenges for web development, Python, and more',
     subdomain: 'code.fundaclass.eu.org',
-    icon: '💻',
+    iconComponent: Code,
     status: 'live',
     category: 'Technology'
   },
@@ -74,7 +90,7 @@ const mockProjects: Project[] = [
     name: 'Geography Explorer',
     description: 'Interactive maps and geographical information about countries and cultures',
     subdomain: 'geography.fundaclass.eu.org',
-    icon: '🌍',
+    iconComponent: Globe,
     status: 'live',
     category: 'Geography'
   },
@@ -83,7 +99,7 @@ const mockProjects: Project[] = [
     name: 'Economics Lab',
     description: 'Understand economics principles through simulations and real-world case studies',
     subdomain: 'economics.fundaclass.eu.org',
-    icon: '📊',
+    iconComponent: TrendingUp,
     status: 'coming-soon',
     category: 'Economics'
   },
@@ -92,7 +108,7 @@ const mockProjects: Project[] = [
     name: 'Philosophy Forum',
     description: 'Explore philosophical concepts and engage in thoughtful discussions',
     subdomain: 'philosophy.fundaclass.eu.org',
-    icon: '🤔',
+    iconComponent: Brain,
     status: 'coming-soon',
     category: 'Philosophy'
   },
@@ -101,7 +117,7 @@ const mockProjects: Project[] = [
     name: 'Literature Library',
     description: 'Access classic and contemporary literature with analysis and discussion guides',
     subdomain: 'literature.fundaclass.eu.org',
-    icon: '📖',
+    iconComponent: Library,
     status: 'live',
     category: 'Literature'
   },
@@ -110,7 +126,7 @@ const mockProjects: Project[] = [
     name: 'Health & Wellness',
     description: 'Learn about nutrition, fitness, and mental health with expert-guided resources',
     subdomain: 'health.fundaclass.eu.org',
-    icon: '🏃',
+    iconComponent: Heart,
     status: 'beta',
     category: 'Health'
   },
@@ -134,7 +150,7 @@ export default function Home() {
   }, [searchValue]);
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-background">
       <Header onSearchChange={setSearchValue} searchValue={searchValue} />
       
       <main className="flex-grow">
