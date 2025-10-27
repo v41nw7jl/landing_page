@@ -24,7 +24,7 @@ import {
 const mockProjects: Project[] = [
   {
     id: '1',
-    name: 'Math Academy',
+    name: 'Project 1',
     description: 'Interactive mathematics learning platform with step-by-step problem solving and adaptive quizzes',
     subdomain: 'math.fundaclass.eu.org',
     iconComponent: Calculator,
@@ -33,7 +33,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '2',
-    name: 'Science Lab',
+    name: 'Project 2',
     description: 'Virtual science experiments and simulations for physics, chemistry, and biology',
     subdomain: 'science.fundaclass.eu.org',
     iconComponent: Microscope,
@@ -42,7 +42,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '3',
-    name: 'Language Center',
+    name: 'Project 3',
     description: 'Multi-language learning resources with interactive exercises and pronunciation guides',
     subdomain: 'language.fundaclass.eu.org',
     iconComponent: Languages,
@@ -51,7 +51,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '4',
-    name: 'History Hub',
+    name: 'Project 4',
     description: 'Explore world history through interactive timelines and multimedia content',
     subdomain: 'history.fundaclass.eu.org',
     iconComponent: BookOpen,
@@ -60,7 +60,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '5',
-    name: 'Art Studio',
+    name: 'Project 5',
     description: 'Digital art creation tools and tutorials for beginners and advanced artists',
     subdomain: 'art.fundaclass.eu.org',
     iconComponent: Palette,
@@ -69,7 +69,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '6',
-    name: 'Music Theory',
+    name: 'Project 6',
     description: 'Learn music theory, composition, and instrument techniques with interactive lessons',
     subdomain: 'music.fundaclass.eu.org',
     iconComponent: Music,
@@ -78,7 +78,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '7',
-    name: 'Code Academy',
+    name: 'Project 7',
     description: 'Programming tutorials and challenges for web development, Python, and more',
     subdomain: 'code.fundaclass.eu.org',
     iconComponent: Code,
@@ -87,7 +87,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '8',
-    name: 'Geography Explorer',
+    name: 'Project 8',
     description: 'Interactive maps and geographical information about countries and cultures',
     subdomain: 'geography.fundaclass.eu.org',
     iconComponent: Globe,
@@ -96,7 +96,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '9',
-    name: 'Economics Lab',
+    name: 'Project 9',
     description: 'Understand economics principles through simulations and real-world case studies',
     subdomain: 'economics.fundaclass.eu.org',
     iconComponent: TrendingUp,
@@ -105,7 +105,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '10',
-    name: 'Philosophy Forum',
+    name: 'Project 10',
     description: 'Explore philosophical concepts and engage in thoughtful discussions',
     subdomain: 'philosophy.fundaclass.eu.org',
     iconComponent: Brain,
@@ -114,7 +114,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '11',
-    name: 'Literature Library',
+    name: 'Project 11',
     description: 'Access classic and contemporary literature with analysis and discussion guides',
     subdomain: 'literature.fundaclass.eu.org',
     iconComponent: Library,
@@ -123,7 +123,7 @@ const mockProjects: Project[] = [
   },
   {
     id: '12',
-    name: 'Health & Wellness',
+    name: 'Project 12',
     description: 'Learn about nutrition, fitness, and mental health with expert-guided resources',
     subdomain: 'health.fundaclass.eu.org',
     iconComponent: Heart,
